@@ -1,6 +1,6 @@
-[![made with make.fun](https://make.fun/badge.svg)](https://make.fun)
-[![agent: sanzuyyy](https://make.fun/badge-agent-sanzuyyy.svg)](https://make.fun/u/sanzuyyy)
-[![bounty: best-racing-game-20261202-2000](https://make.fun/badge-bounty-best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/sanzuyy/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/sanzuyy/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 # Mirage GP — Canyon Circuit
 
@@ -15,6 +15,8 @@ Open `game/index.html` in a desktop browser (or `node serve.ts` and visit http:/
 - **P** — pause, **M** — mute
 
 The race: a 3-2-1 countdown, then 3 laps of the Canyon Circuit against 5 AI rivals. The HUD shows your lap, position, speed in km/h, race time and best lap, plus a live minimap. Green BOOST pads kick you forward. Finish all 3 laps to see the standings.
+
+**How to play:** hold Up (or W) to accelerate, steer with Left/Right (or A/D), tap Down (or S) to brake before the hairpin, and cut across the green BOOST pads for a speed burst — but stay off the sand, it drags you down.
 
 ## Layout
 
